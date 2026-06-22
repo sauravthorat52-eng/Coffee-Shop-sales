@@ -8,8 +8,7 @@ This project transforms raw transactional data into actionable operational and m
 
 ## 📊 Executive Dashboard Preview
 
-![Coffee Shop Dashboard Screenshot](https://via.placeholder.com/800x450.png?text=Replace+this+placeholder+with+your+actual+dashboard+screenshot+URL)  
-> *💡 **Tip:** Upload your dashboard screenshot to your GitHub repository and replace the placeholder URL above with your actual image path.*
+![Coffee Shop Dashboard Screenshot](https://github.com/sauravthorat52-eng/Coffee-Shop-sales/blob/main/Screenshot%202026-05-01%20175721.png)  
 
 ---
 
@@ -64,6 +63,5 @@ The model tracks three primary macro-level metrics to evaluate overall business 
 
 I am actively seeking **Data Analyst** roles where I can translate operational datasets into bottom-line growth. Let's connect!
 
-* **LinkedIn:** [Your Name](https://linkedin.com/in/your-profile)
-* **Portfolio Website:** [yourportfolio.com](https://yourportfolio.com)
-* **Email:** [your.email@example.com](mailto:your.email@example.com)
+* **LinkedIn:** [https://www.linkedin.com/in/saurav-thorat-33933b327](https://www.linkedin.com/in/saurav-thorat-33933b327)
+* **Email:** [sauravthorat52@gmail.com](sauravthorat52@gmail.com)
