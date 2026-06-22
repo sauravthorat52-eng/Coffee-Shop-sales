@@ -53,7 +53,7 @@ The model tracks three primary macro-level metrics to evaluate overall business 
 
 ## 📁 How to Access the Model
 
-1.  **Download** the `.xlsx` file located in this repository.
+1.  **Download** the `Coffee shop sale.xlsx` file located in this repository.
 2.  **Open** the file in Microsoft Excel (Version 2016 or newer recommended).
 3.  **Interact:** Use the *Month* and *Weekday* slicers on the left panel to filter the charts dynamically.
 
